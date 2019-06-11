@@ -8,4 +8,9 @@
   1. Map-Projection (en|日本語)
 * API Reference (en|日本語)
 
+---
+## Appendix
+* Accuracy of Map-Projection 
+
+
 
