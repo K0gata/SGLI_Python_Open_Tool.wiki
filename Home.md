@@ -1,16 +1,35 @@
 # SPOT Documentation
-## Table of Contents
-* Quick Start Guide (en|日本語)
-* Installation (en|日本語)
-* Tutorial 
-  1. Open and Read (en|日本語)
-  1. Output data as Image (en|日本語)
-  1. Map-Projection (en|日本語)
-* API Reference (en|日本語)
+## 目次
+* クイックスタートガイド
+* インストール
+* チュートリアル
+  1. コンセプト
+  1. オープンと読み込み
+  1. 画像出力
+  1. 地図投影
+  1. 座標検索
+* APIリファレンス
+
+## 付録
+* 画像出力の詳細
+* 地図投影の精度
+* データ型: プロダクトデータからNumPy配列への変換
 
 ---
+
+## Table of Contents (en)
+* Quick Start Guide
+* Installation
+* Tutorial
+  1. Concept
+  1. Open and Read
+  1. Output Data as Image
+  1. Map-Projection
+  1. Search of the Coordinates
+* API Reference
+
 ## Appendix
-* Accuracy of Map-Projection 
-
-
+* Detail of the Graphic Output
+* Accuracy of the Map-Projection
+* Data Type: Translation from Product data into Numpy array
 
